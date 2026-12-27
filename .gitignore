@@ -1,0 +1,15 @@
+/private/
+__pycache__/
+.venv/
+*.log
+.env*
+*.png
+*.zip
+*.jpg
+*.jpeg
+*.jsonl
+*.mp4
+*.pyc
+dist/
+build/
+.pytest_cache/

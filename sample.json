@@ -1,0 +1,5 @@
+{"data":{"stage":"9-4","stage_id":"main_09-03","raid":false,"plans":[
+  {"id":101,"stage":"main_09-03","meets":true,"all_owned":true,"opers":[{"name":"A"}]},
+  {"id":102,"stage":"main_09-03","meets":true,"all_owned":true,"groups":[{"name":"B"}]},
+  {"id":103,"stage":"main_09-03","meets":null,"all_owned":true,"opers":[{"name":"C"}]}
+]}}

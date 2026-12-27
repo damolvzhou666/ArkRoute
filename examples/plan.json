@@ -1,0 +1,11 @@
+{
+  "stage_name": "demo_01",
+  "opers": [{"name":"先锋甲"}, {"name":"重装乙"}, {"name":"医疗丙"}],
+  "actions": [
+    {"type":"Deploy", "name":"先锋甲", "location":[0,0], "direction":"Right"},
+    {"type":"Retreat", "name":"先锋甲", "costs":90},
+    {"type":"Deploy", "name":"重装乙", "location":[1,0], "direction":"Right"},
+    {"type":"Deploy", "name":"医疗丙", "location":[2,0], "direction":"Left"},
+    {"type":"SkillDaemon"}
+  ]
+}
