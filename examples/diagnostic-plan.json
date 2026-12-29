@@ -1,0 +1,10 @@
+{
+  "stage_name": "demo_02",
+  "actions": [
+    {"name":"先锋甲","location":[0,0],"direction":"Right"},
+    {"name":"重装乙","location":[1,0],"direction":"Right","kills":10},
+    {"type":"Retreat","name":"先锋甲"},
+    {"type":"Skill","name":"重装乙","kills":21},
+    {"name":"医疗丙","location":[2,0],"direction":"Right","kills":18}
+  ]
+}

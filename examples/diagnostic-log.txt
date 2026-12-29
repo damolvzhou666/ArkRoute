@@ -1,0 +1,6 @@
+[2026-01-01 12:00:00 INFO ] Copilot Start
+[2026-01-01 12:00:01 INFO ] CurrentSteps Deploy 先锋甲
+[2026-01-01 12:00:02 INFO ] CurrentSteps Deploy 重装乙
+[2026-01-01 12:00:12 INFO ] CurrentSteps Retreat 先锋甲
+[2026-01-01 12:00:13 INFO ] CurrentSteps UseSkill 重装乙
+[2026-01-01 12:00:22 INFO ] Copilot Completed

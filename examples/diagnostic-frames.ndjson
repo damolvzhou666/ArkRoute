@@ -1,0 +1,8 @@
+{"timestamp":"2026-01-01T12:00:03","status":"ok","progress":10,"dp":40,"slots":0,"life":3}
+{"timestamp":"2026-01-01T12:00:05","status":"ok","progress":12,"dp":42,"slots":0,"life":3}
+{"timestamp":"2026-01-01T12:00:09","status":"ok","progress":18,"dp":46,"slots":0,"life":3}
+{"timestamp":"2026-01-01T12:00:12","status":"ok","progress":21,"dp":30,"slots":1,"life":3}
+{"timestamp":"2026-01-01T12:00:15","status":"overlay","hud_visible":true,"progress":22,"life":3,"sp":[33,45]}
+{"timestamp":"2026-01-01T12:00:17","status":"overlay","hud_visible":true,"progress":23,"life":2,"sp":[35,45]}
+{"timestamp":"2026-01-01T12:00:19","status":"ok","progress":25,"life":1,"dp":37,"slots":1}
+{"timestamp":"2026-01-01T12:00:21","status":"result","result":"failure"}

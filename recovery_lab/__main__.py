@@ -2,11 +2,16 @@ import argparse
 import json
 from pathlib import Path
 from .lint import check
+from .audit_cli import add_options, execute
+from . import tactical_cli, prepare
 
 
 def main():
     parser=argparse.ArgumentParser(description="ArkRoute 作业检查与离线补位模拟")
     sub=parser.add_subparsers(dest="cmd",required=True)
+    add_options(sub)
+    tactical_cli.add_options(sub)
+    prepare.add_options(sub)
     sub.add_parser("demo",help="用合成战况演示补位决策")
     lint=sub.add_parser("lint")
     lint.add_argument("plans",type=Path,nargs="+")
@@ -17,6 +22,15 @@ def main():
     replay.add_argument("--audit",type=Path)
     replay.add_argument("--out",type=Path,default=Path("private/replay-v023"))
     args=parser.parse_args()
+    if args.cmd in ("preflight","diagnose","calibrate","tactics","direct","prepare"):
+        try:
+            if args.cmd=="prepare":
+                return prepare.execute(args)
+            if args.cmd in ("tactics","direct"):
+                return tactical_cli.execute(args)
+            return execute(args)
+        except (OSError,ValueError,KeyError,TypeError,IndexError,ImportError) as exc:
+            parser.error(str(exc))
     if args.cmd=="demo":
         from .demo import simulate
         for event in simulate():

@@ -3,6 +3,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 import os
+from . import __version__
 
 STYLE = """
 *{box-sizing:border-box}body{margin:0;background:#101820;color:#e6edf0;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}
@@ -36,7 +37,7 @@ def render(summary,source,output):
     errors=sum(bool(r["errors"]) for r in checks)
     html=['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
           '<title>ArkRoute · 离线补位审计</title><style>',STYLE,'</style><main><header>',
-          '<div class="tag">ARKROUTE / 0.2.3-alpha　　OFFLINE</div><h1>战场补位回放</h1>',
+          f'<div class="tag">ARKROUTE / {__version__}　　OFFLINE</div><h1>战场补位回放</h1>',
           '<p>从干员卡冷却、费用和空位找出可以重新评估部署的时刻。点击进度查看原图。</p>',
           '<div class="metrics">']
     for value,caption in [(total,"输入截图"),(ok,"可分析帧"),(total-ok,"跳过帧"),

@@ -1,0 +1,17 @@
+{
+  "stage":"demo_02", "slots":2, "alert_steps":4, "critical_steps":2, "gap_s":1.5, "reserve_dp":5,
+  "routes":{"下路":[[4,0],[3,0],[2,0],[1,0],[0,0]]},
+  "spots":[
+    {"cell":[1,0],"terrain":1,"faces":["Right"]},
+    {"cell":[2,0],"terrain":1,"faces":["Right"]},
+    {"cell":[2,1],"terrain":2,"faces":["Up","Left"]}
+  ],
+  "units":{
+    "先锋甲":{"terrain":1,"block":1,"backup":true,"range_right":[[0,0],[1,0]],"skill":{"kind":"dp","below":24}},
+    "重装乙":{"terrain":1,"block":3,"backup":true,"range_right":[[0,0]],"skill":{"kind":"defense","hp":0.4}},
+    "医疗丙":{"terrain":2,"block":0},
+    "术师丁":{"terrain":2,"block":0,"air":true,"range_right":[[1,-1],[1,0],[1,1]],"skill":{"kind":"burst","min_targets":2,"duration_s":15,"cycle_s":60}}
+  },
+  "zones":{"炮击":[[2,0],[2,1]]},
+  "objectives":[{"route":"下路","role":"block","units":["先锋甲","重装乙"],"zones":["炮击"]}]
+}
